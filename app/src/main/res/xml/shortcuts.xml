@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="toggle"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_power"
+        android:shortcutShortLabel="@string/shortcut_toggle_short"
+        android:shortcutLongLabel="@string/shortcut_toggle_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="cv.todaysign.vpn"
+            android:targetClass="cv.todaysign.vpn.MainActivity">
+            <extra android:name="shortcut_action" android:value="toggle" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="dns"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_dns"
+        android:shortcutShortLabel="@string/shortcut_dns_short"
+        android:shortcutLongLabel="@string/shortcut_dns_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="cv.todaysign.vpn"
+            android:targetClass="cv.todaysign.vpn.MainActivity">
+            <extra android:name="shortcut_action" android:value="dns" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="servers"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_servers"
+        android:shortcutShortLabel="@string/shortcut_servers_short"
+        android:shortcutLongLabel="@string/shortcut_servers_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="cv.todaysign.vpn"
+            android:targetClass="cv.todaysign.vpn.MainActivity">
+            <extra android:name="shortcut_action" android:value="servers" />
+        </intent>
+    </shortcut>
+</shortcuts>

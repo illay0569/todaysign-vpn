@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_toggle_short">Connect / Disconnect</string>
+    <string name="shortcut_toggle_long">Connect or disconnect Today Sign VPN</string>
+    <string name="shortcut_dns_short">DNS Tunnel</string>
+    <string name="shortcut_dns_long">Open DNS Tunnel mode</string>
+    <string name="shortcut_servers_short">Servers</string>
+    <string name="shortcut_servers_long">Open server list</string>
+    <string name="widget_label">Today Sign VPN</string>
+    <string name="widget_description">Connect or disconnect with one tap</string>
+</resources>

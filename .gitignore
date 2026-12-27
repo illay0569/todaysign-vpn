@@ -1,0 +1,6 @@
+release.keystore
+.keystore-pass
+build/
+*.apk
+*.apk.idsig
+test/classes/
