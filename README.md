@@ -6,6 +6,14 @@ A clean, fast Android VPN client for V2Ray / Xray subscriptions and configs — 
 ![Core](https://img.shields.io/badge/core-Xray-blue)
 ![Version](https://img.shields.io/badge/version-1.15-orange)
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/screen1.png" width="240" alt="Home — connected">
+  <img src="docs/screenshots/screen2.png" width="240" alt="Servers">
+  <img src="docs/screenshots/screen3.png" width="240" alt="Settings">
+</p>
+
 ## Download
 
 Get the latest APK from the [Releases](https://github.com/illay0569/todaysign-vpn/releases) page.
